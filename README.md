@@ -7,8 +7,8 @@ A collection of Python assignments covering core programming concepts, with an e
 | Assignment | Topic | Status |
 |---|---|---|
 | 1 | Strings | Complete |
-| 2 | Lists | Pending |
-| 3 | Conditions | Pending |
+| 2 | Lists | Complete |
+| 3 | Conditions | Complete |
 | 4 | Dictionaries | Pending |
 | 5 | Functions | Pending |
 
